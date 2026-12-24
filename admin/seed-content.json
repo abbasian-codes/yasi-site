@@ -1,0 +1,943 @@
+{
+ "site": {
+  "email": "yasaman.nh@gmail.com",
+  "instagram": "yasaman_nozari"
+ },
+ "home": {
+  "image": "image-tools/Landpage image/Landpage-1-1-q88.webp",
+  "alt": "Hanging installation of painted canvases by Yasaman Nozari",
+  "description": "Yasaman Nozari, painter and writer born in Tehran and based in Ghent, Belgium."
+ },
+ "works": {
+  "description": "Paintings and drawings by Yasaman Nozari, by series and exhibition.",
+  "categories": [
+   "Painting",
+   "Drawing"
+  ]
+ },
+ "series": [
+  {
+   "file": "SmallOcean.html",
+   "category": "Painting",
+   "visible": true,
+   "title": "A Small Ocean Swallowed",
+   "year": "2025",
+   "cover": "image-tools/small-ocean/output/Grooving, oil on canvas, 130x90 cm, 2025-600-2.webp",
+   "heading": "A Small Ocean Swallowed",
+   "pageTitle": "A Small Ocean Swallowed",
+   "description": "Inspired by Belgium's cultural diversity, Yasaman Nozari merges her Iranian roots with modern European influences.",
+   "intro": "Inspired by Belgium's cultural diversity, Yasaman Nozari merges her Iranian roots with modern European influences.",
+   "hero": "image-tools/small-ocean/output/small-ocean-crop-fs.webp",
+   "topSpace": true,
+   "pdf": "pdfs/Copy of pressemitteilung_yasaman_nozari_68projects_de_en.pdf",
+   "textPage": {
+    "file": "SmallOcean-text.html",
+    "heading": "A Small Ocean Swallowed",
+    "description": "Inspired by Belgium's cultural diversity, Yasaman Nozari merges her Iranian roots with modern European influences. This fusion gives rise to an abstract…",
+    "body": "Inspired by Belgium's cultural diversity, Yasaman Nozari merges her Iranian roots with modern European influences. This fusion gives rise to an abstract visual language that, through a powerful color palette—magenta, orange, vibrant green, and blue—creates an emotional and spiritual impact. Nozari’s works transcend cultural boundaries, resonating on multiple levels by blending shapes, colors, and lines into an almost meditative aesthetic.\n\nOil, paper, canvas and mixed media works.",
+    "image": "image-tools/small-ocean/output/Grooving, oil on canvas, 130x90 cm, 2025-600-2.webp",
+    "imageFirst": true
+   },
+   "works": [
+    {
+     "image": "image-tools/small-ocean/output/A Maypole, oil on canvas, 100x80 cm, 2025-1200.webp",
+     "thumb": "image-tools/small-ocean/output/A Maypole, oil on canvas, 100x80 cm, 2025-600-1.webp",
+     "caption": "A Maypole , 100x80 cm, 2025",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/small-ocean/output/A small ocean swallowed, oil on canvas, 134x190 cm, 2025-1200.webp",
+     "thumb": "image-tools/small-ocean/output/A small ocean swallowed, oil on canvas, 134x190 cm, 2025-600-1.webp",
+     "caption": "A small ocean swallowed, 134x190 cm, 2025",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/small-ocean/output/Bodies in Water, oil on canvas, 95x140cm, 2025-1200.webp",
+     "thumb": "image-tools/small-ocean/output/Bodies in Water, oil on canvas, 95x140cm, 2025-600.webp",
+     "caption": "Bodies in Water, 95x140cm, 2025",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/small-ocean/output/Copy of Shrinking landscapes, oil on canvas, 80x70cm, 2025-1200.webp",
+     "thumb": "image-tools/small-ocean/output/Copy of Shrinking landscapes, oil on canvas, 80x70cm, 2025-600-1.webp",
+     "caption": "Shrinking landscapes, 80x70cm, 2025",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/small-ocean/output/Groove of a Good Greive, Oil on canvas, 128x85cm, 2025-1200.webp",
+     "thumb": "image-tools/small-ocean/output/Groove of a Good Greive, Oil on canvas, 128x85cm, 2025-600-1.webp",
+     "caption": "Groove of a Good Grief, 128x85cm, 2025",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/small-ocean/output/Grooving, oil on canvas, 130x90 cm, 2025-1200.webp",
+     "thumb": "image-tools/small-ocean/output/Grooving, oil on canvas, 130x90 cm, 2025-600-2.webp",
+     "caption": "Grooving, 130x90 cm, 2025",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/small-ocean/output/Half in-Half out, oil and acrylic on canvas, 140x90 cm, 2025-1200.webp",
+     "thumb": "image-tools/small-ocean/output/Half in-Half out, oil and acrylic on canvas, 140x90 cm, 2025-600-1.webp",
+     "caption": "Half in-Half out, 140x90 cm, 2025",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/small-ocean/output/Installation shot-1200.webp",
+     "thumb": "image-tools/small-ocean/output/Installation shot-600-1.webp",
+     "caption": "Installation",
+     "alt": "A Small Ocean Swallowed, installation view"
+    },
+    {
+     "image": "image-tools/small-ocean/output/Installation shot(1)-1200.webp",
+     "thumb": "image-tools/small-ocean/output/Installation shot(1)-600.webp",
+     "caption": "Installation",
+     "alt": "A Small Ocean Swallowed, installation view"
+    }
+   ],
+   "softCaptions": false
+  },
+  {
+   "file": "different-Kinds-of-Incomplete.html",
+   "category": "Painting",
+   "visible": true,
+   "title": "Different Kinds of Incomplete",
+   "year": "2024",
+   "cover": "image-tools/different-kind/output/installing-2-600.webp",
+   "heading": "Different Kinds of Incomplete",
+   "pageTitle": "Different Kinds of Incomplete",
+   "description": "Ballon Rouge Collective recently announced the opening of Iranian painter Yasaman Nozari’s debut solo show in Belgium “Different Kinds of Incomplete”.",
+   "intro": "Ballon Rouge Collective recently announced the opening of Iranian painter Yasaman Nozari’s debut solo show in Belgium “Different Kinds of Incomplete”.",
+   "hero": "image-tools/different-kind/output/A Flower in mouth (for Niloo), 2024, Oil and acrylic on canvas, 200 x 150 cm-600-3.webp",
+   "topSpace": true,
+   "pdf": "pdfs/Copy of Different Kinds of Incomplete Press Release.pdf",
+   "textPage": {
+    "file": "different-Kinds-of-Incomplete-text.html",
+    "heading": "Different Kinds of Incomplete",
+    "description": "Ballon Rouge Collective recently announced the opening of Iranian painter Yasaman Nozari’s debut solo show in Belgium “Different Kinds of Incomplete”. The…",
+    "body": "Ballon Rouge Collective recently announced the opening of Iranian painter Yasaman Nozari’s debut solo show in Belgium “Different Kinds of Incomplete”. The exhibition opened on September 12th and will be on view until November 2nd, 2024. Different Kinds of Incomplete, Nozari’s first solo exhibition with Ballon Rouge, is an apt title as a reflection of both these paintings and Nozari’s practice. In this series, she aims to achieve a collage-like feeling by producing different types of imagery on a single canvas, like a chimera. One recurring object is a cup. For Nozari, the cup is a metaphor for painting itself - a space to be filled, a study of light, surfaces, shapes, reflections, and the everyday. A man-made utilitarian object used rhythmically but always with a new texture and perspective. The paintings represent the collision she seeks in her work, and her aim to act as a mediator within her abstract world.",
+    "image": "image-tools/different-kind/output/A Flower in mouth (for Niloo), 2024, Oil and acrylic on canvas, 200 x 150 cm-600-2.webp",
+    "imageFirst": false,
+    "wideImage": true
+   },
+   "works": [
+    {
+     "image": "image-tools/different-kind/output/A Flower in mouth (for Niloo), 2024, Oil and acrylic on canvas, 200 x 150 cm-1200.webp",
+     "thumb": "image-tools/different-kind/output/A Flower in mouth (for Niloo), 2024, Oil and acrylic on canvas, 200 x 150 cm-600-1.webp",
+     "caption": "A Flower in mouth (for Niloo), 2024, Oil and acrylic on canvas, 200 x 150 cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/different-kind/output/A Long Murmuring, 2024, Oil and Acrylic on Canvas, 150x100 cm-1200.webp",
+     "thumb": "image-tools/different-kind/output/A Long Murmuring, 2024, Oil and Acrylic on Canvas, 150x100 cm-600-1.webp",
+     "caption": "A Long Murmuring, 2024, Oil and Acrylic on Canvas, 150x100 cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/different-kind/output/Becoming Constellations, Acrylic, Ink and Oil on Canvas, 100x80 cm, 2024-1200.webp",
+     "thumb": "image-tools/different-kind/output/Becoming Constellations, Acrylic, Ink and Oil on Canvas, 100x80 cm, 2024-600-1.webp",
+     "caption": "Becoming Constellations, Acrylic, Ink and Oil on Canvas, 100x80 cm, 2024",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/different-kind/output/Circling in One Spot, Acrylics on Canvas, 100x80 cm, 2024-1200.webp",
+     "thumb": "image-tools/different-kind/output/Circling in One Spot, Acrylics on Canvas, 100x80 cm, 2024-600-1.webp",
+     "caption": "Circling in One Spot, Acrylics on Canvas, 100x80 cm, 2024",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/different-kind/output/Collage of Exhausted Verbiage, Oil and Acrylic on Canvas, 190x134 cm, 2024-1200.webp",
+     "thumb": "image-tools/different-kind/output/Collage of Exhausted Verbiage, Oil and Acrylic on Canvas, 190x134 cm, 2024-600-1.webp",
+     "caption": "Collage of Exhausted Verbiage, Oil and Acrylic on Canvas, 190x134 cm, 2024",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/different-kind/output/Outline, 2024, 100 x 200 cm (diptych), oil and acrylic on canvas-1200.webp",
+     "thumb": "image-tools/different-kind/output/Outline, 2024, 100 x 200 cm (diptych), oil and acrylic on canvas-600-1.webp",
+     "caption": "Outline, 2024, 100 x 200 cm (diptych), oil and acrylic on canvas",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/different-kind/output/Planetary Bodies, Oil and Acrylics on Canvas, 100x80 cm, 2024-1200.webp",
+     "thumb": "image-tools/different-kind/output/Planetary Bodies, Oil and Acrylics on Canvas, 100x80 cm, 2024-600-1.webp",
+     "caption": "Planetary Bodies, Oil and Acrylics on Canvas, 100x80 cm, 2024",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/different-kind/output/Tipotoeing, 2024, Oil and acrylic on Canvas, 100x80 cm.-1200.webp",
+     "thumb": "image-tools/different-kind/output/Tipotoeing, 2024, Oil and acrylic on Canvas, 100x80 cm.-600-1.webp",
+     "caption": "Tiptoeing, 2024, Oil and acrylic on Canvas, 100x80 cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/different-kind/output/installing-1-1200.webp",
+     "thumb": "image-tools/different-kind/output/installing-1-600.webp",
+     "caption": "installation",
+     "alt": "Different Kinds of Incomplete, installation view"
+    },
+    {
+     "image": "image-tools/different-kind/output/installing-2-1200.webp",
+     "thumb": "image-tools/different-kind/output/installing-2-600.webp",
+     "caption": "installation",
+     "alt": "Different Kinds of Incomplete, installation view"
+    }
+   ],
+   "softCaptions": true
+  },
+  {
+   "file": "sunKeptSetting.html",
+   "category": "Painting",
+   "visible": true,
+   "title": "The Sun Kept Setting",
+   "year": "2023",
+   "cover": "image-tools/sunKept/output/yasaman-nozari2 (2)-600.webp",
+   "heading": "The Sun Kept Setting",
+   "pageTitle": "The Sun Kept Setting",
+   "description": "Dastan's Basement presents \"The Sun Kept Setting\", a solo exhibition by Yasaman Nozari exploring image creation, perception, and shifting landscapes through…",
+   "intro": "Dastan's Basement presents \"The Sun Kept Setting\", a solo exhibition by Yasaman Nozari exploring image creation, perception, and shifting landscapes through painting.",
+   "hero": "image-tools/sunKept/output/yasaman-nozari2 (2)-600.webp",
+   "topSpace": true,
+   "pdf": "pdfs/Copy of 1402.-2023.-yasaman-nozari.-the-sun-kept-setting-still.-basement.-info-data.-press-release..pdf",
+   "textPage": {
+    "file": "sunKeptSetting-text.html",
+    "heading": "The Sun Kept Setting",
+    "description": "Dastan's Basement shows \"The Sun Kept Setting\", a solo presentation of works by Yasaman Nozari. The exhibition opens on Friday, July 7, 2023, and will be on…",
+    "body": "Dastan's Basement shows \"The Sun Kept Setting\", a solo presentation of works by Yasaman Nozari. The exhibition opens on Friday, July 7, 2023, and will be on display for public viewing until July 28, 2023. Yasaman Nozari (b. 1991, Tehran) is a Painting graduate from the Faculty of Fine Arts of the University of Tehran. With Dastan, Nozari has held one solo exhibition (“In Motion\", Dastan's Basement, Tehran, 2020) and a group exhibition (\"The Joy of Painting\", Dastan's Basement, Tehran, 2022) Yasaman Nozari's current exhibition delves into the fundamental principles of image creation, inviting the viewer to contemplate the act of seeing through a painterly lens. As an impressionist does with the constant light change, she questions the layers that form the image. By juxtaposing painting with reality, Nozari challenges conventional notions of perception. Nozari creates landscapes that each portray various times of the day throughout the show. In her landscapes, Nozari deliberately omits the horizon, opting for compositions that mirror the volatile and tumultuous nature of our living experiences. She is easily inspired by the weather, art, music, or even the sociopolitical upheavals and applies them all in her paintings.\n\nThroughout her work, Nozari frequently confronts dichotomies, seeking to portray the interplay between opposing ideas. However, these divergent concepts are not always at odds with each other; at times, they undergo a transformative fusion, while in other instances, one overpowers the other. This constant interplay results in a delicate equilibrium where opposing forces balance harmoniously.\n\nYasaman Nozari has exhibited her works in “Swinging” at Pirsook Gallery, Shiraz, 2019 |“The Hum” at Delgosha Gallery, Tehran, 2017. Works of Nozari appear in group shows such as “Episode 04”, Mohsen Gallery, Tehran, 2019 | “Badha” at Delgosha Gallery, Tehran, 2018 | “An Instant Mark: On Painting”, Knack Gallery, Tehran, 2018 | \"Running toward Dreams\", Sugar Gallery, Arkansas 2016.",
+    "image": "image-tools/sunKept/output/yasaman-nozari2 (2)-600.webp",
+    "imageFirst": false
+   },
+   "works": [
+    {
+     "image": "image-tools/sunKept/output/Copy of 01_Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-1200.webp",
+     "thumb": "image-tools/sunKept/output/01_Yasaman_Nozauntitled,_oil_on_canvas,_150x100cm,_2023-600.webp",
+     "caption": "untitled, oil on canvas, 150x100cm, 2023",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/sunKept/output/Copy of 03_Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-1200.webp",
+     "thumb": "image-tools/sunKept/output/03. untitled, Oil_on_canvas,_150x100cm,_2023-600.webp",
+     "caption": "untitled, Oil on canvas, 150x100cm, 2023",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/sunKept/output/Copy of 04_Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-1200.webp",
+     "thumb": "image-tools/sunKept/output/04. Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-600.webp",
+     "caption": "untitled, oil on canvas, 150x100cm, 2023",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/sunKept/output/Copy of 06_Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-1200.webp",
+     "thumb": "image-tools/sunKept/output/06.Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-600.webp",
+     "caption": "untitled, oil on canvas, 150x100cm, 2023",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/sunKept/output/Copy of 07_Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-1200.webp",
+     "thumb": "image-tools/sunKept/output/07. Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023-600.webp",
+     "caption": "untitled, oil on canvas, 150x100cm, 2023",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/sunKept/output/Copy of 08_Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-1200.webp",
+     "thumb": "image-tools/sunKept/output/08. Yasaman_Nozari,_untitled,_oil_on_canvas,_150x100cm,_2023_copy-600.webp",
+     "caption": "untitled, oil on canvas, 150x100cm, 2023",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/sunKept/output/yasaman-nozari2 (2)-1200.webp",
+     "thumb": "image-tools/sunKept/output/yasaman-nozari2 (2)-600.webp",
+     "caption": "Installation",
+     "alt": "The Sun Kept Setting, installation view"
+    },
+    {
+     "image": "image-tools/sunKept/output/yasaman-nozari3-1200.webp",
+     "thumb": "image-tools/sunKept/output/yasaman-nozari3-600.webp",
+     "caption": "Installation",
+     "alt": "The Sun Kept Setting, installation view"
+    },
+    {
+     "image": "image-tools/sunKept/output/yasaman-nozari4-1200.webp",
+     "thumb": "image-tools/sunKept/output/yasaman-nozari4-600.webp",
+     "caption": "Installation",
+     "alt": "The Sun Kept Setting, installation view"
+    },
+    {
+     "image": "image-tools/sunKept/output/yasaman-nozari5 (1)-1200.webp",
+     "thumb": "image-tools/sunKept/output/yasaman-nozari5 (1)-600.webp",
+     "caption": "Installation",
+     "alt": "The Sun Kept Setting, installation view"
+    }
+   ],
+   "softCaptions": true
+  },
+  {
+   "file": "inMotion.html",
+   "category": "Painting",
+   "visible": true,
+   "title": "In Motion",
+   "year": "2020",
+   "cover": "image-tools/in-motion/output/Fragments(1), oil color, color collages and glue on canvas, 30.40 cm, 2020-600.webp",
+   "heading": "In Motion",
+   "pageTitle": "In Motion",
+   "description": "Dastan presents a solo exhibition of works by Yasaman Nozari titled “In Motion” at Dastan’s Basement.",
+   "intro": "Dastan presents a solo exhibition of works by Yasaman Nozari titled “In Motion” at Dastan’s Basement.",
+   "hero": "image-tools/in-motion/output/Fragments(1), oil color, color collages and glue on canvas, 30.40 cm, 2020-600.webp",
+   "topSpace": true,
+   "pdf": "",
+   "textPage": {
+    "file": "inMotion-text.html",
+    "heading": "In Motion",
+    "description": "Dastan presents a solo exhibition of works by Yasaman Nozari titled “In Motion” at Dastan’s Basement. The exhibition will open on Friday, September 11…",
+    "body": "Dastan presents a solo exhibition of works by Yasaman Nozari titled “In Motion” at Dastan’s Basement. The exhibition will open on Friday, September 11, 2020, and will be on display for public viewing until September 25. Her first solo show at Dastan, this exhibition includes oil, water color, and acrylic paintings on cardboard and canvas.\n\nYasaman Nozari (b. 1991, Tehran) is a graduate of painting from University of Tehran, Faculty of Fine Arts. Currently living and working in Tehran, she began her artistic practice in 2013. Her paintings have been previously featured in two solo shows and several group exhibitions. The current series has been the result of two years of work.\n\n“In Motion” features the artist’s careful examination of classical landscape painting combined with a fluid rendition of structural elements. Trimmed into fragmented ribs hovering in abstract landscapes, these structural elements, dissolve any signs of solidity and stagnation. As stated by the artist, the landscapes in these paintings have been experienced by movement, depicted through “consecutive appearance of lines that connect the surfaces together.”",
+    "image": "image-tools/in-motion/output/motion diagram for a falling object, oil color on canvas, 102.5x144.5 cm, 2020-600.webp",
+    "imageFirst": false
+   },
+   "works": [
+    {
+     "image": "image-tools/in-motion/output/Broke into(green field), oil color on canvas, 50.70 cm, 2019-1200.webp",
+     "thumb": "image-tools/in-motion/output/Broke into(green field), oil color on canvas, 50.70 cm, 2019-600.webp",
+     "caption": "Broke into(green field), oil color on canvas, 50.70 cm, 2019",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/in-motion/output/Fragments(1), oil color, color collages and glue on canvas, 30.40 cm, 2020-1200.webp",
+     "thumb": "image-tools/in-motion/output/Fragments(1), oil color, color collages and glue on canvas, 30.40 cm, 2020-600.webp",
+     "caption": "Fragments(1), oil color, color collages and glue on canvas, 30.40 cm, 2020",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/in-motion/output/Fragments(2), oil color, color collages and glue on canvas, 30.40 cm, 2020-1200.webp",
+     "thumb": "image-tools/in-motion/output/Fragments(2), oil color, color collages and glue on canvas, 30.40 cm, 2020-600.webp",
+     "caption": "Fragments(2), oil color, color collages and glue on canvas, 30.40 cm, 2020",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/in-motion/output/Fragments(3), oil color, color collages and glue on canvas, 30.40 cm, 2020-1200.webp",
+     "thumb": "image-tools/in-motion/output/Fragments(3), oil color, color collages and glue on canvas, 30.40 cm, 2020-600.webp",
+     "caption": "Fragments(3), oil color, color collages and glue on canvas, 30.40 cm, 2020",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/in-motion/output/Gray field, oil color on canvas, 81.40 cm, 2020-1200.webp",
+     "thumb": "image-tools/in-motion/output/Gray field, oil color on canvas, 81.40 cm, 2020-600.webp",
+     "caption": "Gray field, oil color on canvas, 81.40 cm, 2020",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/in-motion/output/Laid bare, acrylics and oil color on canvas, 50.70 cm, 2019-1200.webp",
+     "thumb": "image-tools/in-motion/output/Laid bare, acrylics and oil color on canvas, 50.70 cm, 2019-600.webp",
+     "caption": "Laid bare, acrylics and oil color on canvas, 50.70 cm, 2019",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/in-motion/output/Ribs, oil color on canvas, 89x68.4 cm, 2020-1200.webp",
+     "thumb": "image-tools/in-motion/output/Ribs, oil color on canvas, 89x68.4 cm, 2020-600.webp",
+     "caption": "Ribs, oil color on canvas, 89x68.4 cm, 2020",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/in-motion/output/motion diagram for a falling object, oil color on canvas, 102.5x144.5 cm, 2020-1200.webp",
+     "thumb": "image-tools/in-motion/output/motion diagram for a falling object, oil color on canvas, 102.5x144.5 cm, 2020-600.webp",
+     "caption": "motion diagram for a falling object, oil color on canvas, 102.5x144.5 cm, 2020",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/in-motion/output/untitled(magma), oil color on cardboard, 30.24cm, 2020-1200.webp",
+     "thumb": "image-tools/in-motion/output/untitled(magma), oil color on cardboard, 30.24cm, 2020-600.webp",
+     "caption": "untitled, oil color on cardboard, 30.24cm, 2020",
+     "alt": ""
+    }
+   ],
+   "softCaptions": true
+  },
+  {
+   "file": "making-waves.html",
+   "category": "Painting",
+   "visible": true,
+   "title": "Making Waves",
+   "year": "2018",
+   "cover": "image-tools/making-waves/output/image-001-600.webp",
+   "heading": "Making Waves 2018",
+   "pageTitle": "Making Waves",
+   "description": "Making Waves, a series of watercolours by Yasaman Nozari.",
+   "intro": "",
+   "hero": "image-tools/making-waves/output/image-001-2400.webp",
+   "topSpace": true,
+   "pdf": "",
+   "textPage": null,
+   "works": [
+    {
+     "image": "image-tools/making-waves/output/image-000-1200.webp",
+     "thumb": "image-tools/making-waves/output/image-000-600.webp",
+     "caption": "",
+     "alt": "Making Waves, work 1"
+    },
+    {
+     "image": "image-tools/making-waves/output/image-001-1200.webp",
+     "thumb": "image-tools/making-waves/output/image-001-600.webp",
+     "caption": "",
+     "alt": "Making Waves, work 2"
+    },
+    {
+     "image": "image-tools/making-waves/output/image-002-1200.webp",
+     "thumb": "image-tools/making-waves/output/image-002-600.webp",
+     "caption": "",
+     "alt": "Making Waves, work 3"
+    },
+    {
+     "image": "image-tools/making-waves/output/image-003-1200.webp",
+     "thumb": "image-tools/making-waves/output/image-003-600.webp",
+     "caption": "",
+     "alt": "Making Waves, work 4"
+    },
+    {
+     "image": "image-tools/making-waves/output/image-004-1200.webp",
+     "thumb": "image-tools/making-waves/output/image-004-600.webp",
+     "caption": "",
+     "alt": "Making Waves, work 5"
+    },
+    {
+     "image": "image-tools/making-waves/output/image-005-1200.webp",
+     "thumb": "image-tools/making-waves/output/image-005-600.webp",
+     "caption": "",
+     "alt": "Making Waves, work 6"
+    },
+    {
+     "image": "image-tools/making-waves/output/making waves I, watercolor on cardboard, 45 dar 62 cm, 1396-1200.webp",
+     "thumb": "image-tools/making-waves/output/making waves I, watercolor on cardboard, 45 dar 62 cm, 1396-600.webp",
+     "caption": "",
+     "alt": "Making waves I, watercolor on cardboard, 45 x 62 cm"
+    },
+    {
+     "image": "image-tools/making-waves/output/making waves II, watercolor on cardboard, 26 dar 35 cm, 1396-1200.webp",
+     "thumb": "image-tools/making-waves/output/making waves II, watercolor on cardboard, 26 dar 35 cm, 1396-600.webp",
+     "caption": "",
+     "alt": "Making waves II, watercolor on cardboard, 26 x 35 cm"
+    },
+    {
+     "image": "image-tools/making-waves/output/making waves III, watercolor on cardboard, 28 dar 38 cm, 1396-1200.webp",
+     "thumb": "image-tools/making-waves/output/making waves III, watercolor on cardboard, 28 dar 38 cm, 1396-600.webp",
+     "caption": "",
+     "alt": "Making waves III, watercolor on cardboard, 28 x 38 cm"
+    },
+    {
+     "image": "image-tools/making-waves/output/making waves IV, watercolor on cardboard, 44 dar 62 cm, 1396-1200.webp",
+     "thumb": "image-tools/making-waves/output/making waves IV, watercolor on cardboard, 44 dar 62 cm, 1396-600.webp",
+     "caption": "",
+     "alt": "Making waves IV, watercolor on cardboard, 44 x 62 cm"
+    },
+    {
+     "image": "image-tools/making-waves/output/untitled , watercolor on cardboard, 24.5 dar 16 cm, 1396-1200.webp",
+     "thumb": "image-tools/making-waves/output/untitled , watercolor on cardboard, 24.5 dar 16 cm, 1396-600.webp",
+     "caption": "",
+     "alt": "Untitled, watercolor on cardboard, 24.5 x 16 cm"
+    }
+   ],
+   "softCaptions": true
+  },
+  {
+   "file": "hum.html",
+   "category": "Painting",
+   "visible": true,
+   "title": "The Hum",
+   "year": "2017",
+   "cover": "image-tools/The-Hum/output/The Hum-(Magma) 2017 oil on paper 38cm-28cm-600.webp",
+   "heading": "THE HUM",
+   "pageTitle": "The Hum",
+   "description": "Yasaman Nozari’s paintings move through memory, fragmentation and layered realities.",
+   "intro": "Yasaman Nozari’s paintings move through memory, fragmentation and layered realities.\n\nOil, paper, canvas and mixed media works.",
+   "hero": "image-tools/The-Hum/output/The Hum-(Magma) 2017 oil on paper 38cm-28cm-600.webp",
+   "topSpace": false,
+   "pdf": "",
+   "textPage": null,
+   "works": [
+    {
+     "image": "image-tools/The-Hum/output/The Hum-(Magma) 2017 oil on paper 38cm-28cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The Hum-(Magma) 2017 oil on paper 38cm-28cm-600.webp",
+     "caption": "The Hum (Magma)",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/The-Hum/output/The hum-An infinite loop before someone starts to sing-49.5-40cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The hum-An infinite loop before someone starts to sing-49.5-40cm-600.webp",
+     "caption": "An infinite loop before someone starts to sing",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/The-Hum/output/The hum-Grid 56-43.5cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The hum-Grid 56-43.5cm-600.webp",
+     "caption": "Grid 56-43.5cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/The-Hum/output/The Hum-Landscape 37-37cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The Hum-Landscape 37-37cm-600.webp",
+     "caption": "Landscape 37-37cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/The-Hum/output/The Hum-Lines 2017 - Oil on paper - 37.5 cm -26.5 cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The Hum-Lines 2017 - Oil on paper - 37.5 cm -26.5 cm-600.webp",
+     "caption": "Lines 2017 - Oil on paper - 37.5 cm -26.5 cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/The-Hum/output/The Hum-Monotone 2-21.5-36cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The Hum-Monotone 2-21.5-36cm-600.webp",
+     "caption": "Monotone 2-21.5-36cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/The-Hum/output/The hum-Soundless -52-33cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The hum-Soundless -52-33cm-600.webp",
+     "caption": "Soundless 52-33cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/The-Hum/output/The Hum-Sunflowers 2016 - oil on paper -63.5cm-47cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The Hum-Sunflowers 2016 - oil on paper -63.5cm-47cm-600.webp",
+     "caption": "Sunflowers 2016 - oil on paper -63.5cm-47cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/The-Hum/output/The Hum-Trees 2016 Ink, Pen on paper 62.5cm -40cm-1200.webp",
+     "thumb": "image-tools/The-Hum/output/The Hum-Trees 2016 Ink, Pen on paper 62.5cm -40cm-600.webp",
+     "caption": "Trees 2016 Ink, Pen on paper 62.5cm -40cm",
+     "alt": ""
+    }
+   ],
+   "softCaptions": true
+  },
+  {
+   "file": "drawings.html",
+   "category": "Drawing",
+   "visible": true,
+   "title": "Drawings",
+   "year": "",
+   "cover": "image-tools/drawings/output/Layered Mountain, Acrylic and silkscreen on canvas, 70 × 90 cm, 2026-600-1.webp",
+   "heading": "Drawing",
+   "pageTitle": "Drawing",
+   "description": "Drawings and silkscreen works by Yasaman Nozari.",
+   "intro": "",
+   "hero": "image-tools/drawings/output/What is left after a painting, oil and acrylic on vynil, 2026.png-600-3.webp",
+   "topSpace": false,
+   "pdf": "",
+   "textPage": null,
+   "works": [
+    {
+     "image": "image-tools/drawings/output/Black  Ground, Silkscreen and acrylic on canvas, 40 x 50 cm, 2026-1200.webp",
+     "thumb": "image-tools/drawings/output/Black  Ground, Silkscreen and acrylic on canvas, 40 x 50 cm, 2026-600-1.webp",
+     "caption": "Black Ground, Silkscreen and acrylic on canvas, 40 x 50 cm, 2026",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/Hiding in Plain Sight, Silkscreen and acrylic on canvas 45 x 73 cm, 2026-1200.webp",
+     "thumb": "image-tools/drawings/output/Hiding in Plain Sight, Silkscreen and acrylic on canvas 45 × 73 cm, 2026-600-2.webp",
+     "caption": "Hiding in Plain Sight, Silkscreen and acrylic on canvas 45 × 73 cm, 2026",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/Inaccessible Universes I, 2026 Silkscreen and acrylic on canvas 39 x 59 cm-1200.webp",
+     "thumb": "image-tools/drawings/output/Inaccessible Universes I, 2026 Silkscreen and acrylic on canvas 39 × 59 cm-600-1.webp",
+     "caption": "Inaccessible Universes I, 2026 Silkscreen and acrylic on canvas 39 × 59 cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/Inaccessible Universes II, 2026 Silkscreen and acrylic on canvas 39 x 59 cm-1200.webp",
+     "thumb": "image-tools/drawings/output/Inaccessible Universes II, 2026 Silkscreen and acrylic on canvas 39 × 59 cm-600-1.webp",
+     "caption": "Inaccessible Universes II, 2026 Silkscreen and acrylic on canvas 39 × 59 cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/Inaccessible Universes III, 2026 Silkscreen and acrylic on canvas 39 x 59 cm-1200.webp",
+     "thumb": "image-tools/drawings/output/Inaccessible Universes III, 2026 Silkscreen and acrylic on canvas 39 × 59 cm-600-1.webp",
+     "caption": "Inaccessible Universes III, 2026 Silkscreen and acrylic on canvas 39 × 59 cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/Layered Mountain, Acrylic and silkscreen on canvas, 70 x 90 cm, 2026-1200.webp",
+     "thumb": "image-tools/drawings/output/Layered Mountain, Acrylic and silkscreen on canvas, 70 × 90 cm, 2026-600-1.webp",
+     "caption": "Layered Mountain, Acrylic and silkscreen on canvas, 70 × 90 cm, 2026",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/Silk-screen and water color on cardboard - 29x21 cm-1200.webp",
+     "thumb": "image-tools/drawings/output/Silk-screen and water color on cardboard - 29×21 cm-600.webp",
+     "caption": "Silk-screen and water color on cardboard - 29×21 cm",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/Soft Architecture, Silkscreen, acrylic, and vinyl on canvas 59 x 90 cm, 2026-1200.webp",
+     "thumb": "image-tools/drawings/output/Soft Architecture, Silkscreen, acrylic, and vinyl on canvas 59 × 90 cm, 2026-600.webp",
+     "caption": "Soft Architecture, Silkscreen, acrylic, and vinyl on canvas 59 × 90 cm, 2026",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/The Sealed Jar, Silkscreen and acrylic on canvas, 59 x 90 cm, 2026-1200.webp",
+     "thumb": "image-tools/drawings/output/The Sealed Jar, Silkscreen and acrylic on canvas, 59 × 90 cm, 2026-600-1.webp",
+     "caption": "The Sealed Jar, Silkscreen and acrylic on canvas, 59 × 90 cm, 2026",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/The Torn Envelope, Silkscreen and acrylic on canvas 59 x 90 cm, 2026-1200.webp",
+     "thumb": "image-tools/drawings/output/The Torn Envelope, Silkscreen and acrylic on canvas 59 × 90 cm, 2026-600-1.webp",
+     "caption": "The Torn Envelope, Silkscreen and acrylic on canvas 59 × 90 cm, 2026",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/Unsettled Interior, Silkscreen and acrylic on canvas 50 x 60 cm, 2026-1200.webp",
+     "thumb": "image-tools/drawings/output/Unsettled Interior, Silkscreen and acrylic on canvas 50 × 60 cm, 2026-600.webp",
+     "caption": "Unsettled Interior, Silkscreen and acrylic on canvas 50 × 60 cm, 2026",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/What is left after a painting, oil and acrylic on vynil, 2026-1200.webp",
+     "thumb": "image-tools/drawings/output/What is left after a painting, oil and acrylic on vynil, 2026.png-600-2.webp",
+     "caption": "What is left after a painting, oil and acrylic on vinyl, 2026",
+     "alt": ""
+    },
+    {
+     "image": "image-tools/drawings/output/What is left after a painting, oil and acrylic on vynil, 2026.png-1200.webp",
+     "thumb": "image-tools/drawings/output/What is left after a painting, oil and acrylic on vynil, 2026.png-600-1.webp",
+     "caption": "What is left after a painting, oil and acrylic on vinyl, 2026",
+     "alt": ""
+    }
+   ],
+   "softCaptions": true
+  }
+ ],
+ "newsPage": {
+  "heading": "News & Exhibition History",
+  "description": "News and exhibition history of the painter Yasaman Nozari."
+ },
+ "news": [
+  {
+   "visible": true,
+   "date": "May 3",
+   "year": "2026",
+   "tag": "Open Studio",
+   "title": "Open Studio Day — Nucleo Gent",
+   "venue": "Nucleo, Ghent",
+   "text": "Participating in the open studio day at Nucleo Gent.",
+   "link": "https://nucleo.be/en/news/open-ateliers-19",
+   "linkLabel": "nucleo.be",
+   "image": "image-tools/news-images/IMG_20260504_194025_148.jpg",
+   "thumb": "image-tools/news-images/news1-1000.webp",
+   "textPage": null
+  },
+  {
+   "visible": true,
+   "date": "March",
+   "year": "2026",
+   "tag": "Duo Exhibition",
+   "title": "*A Mirror Coated in Grey*",
+   "venue": "Curated by Rojin Delfan — Trefpunt, Ghent",
+   "text": "A duo show curated by Rojin Delfan. The following text is about Nozari's own work within the exhibition.",
+   "link": "",
+   "linkLabel": "",
+   "image": "image-tools/news-images/IMG_20260504_194025_026.jpg",
+   "thumb": "image-tools/news-images/news2-1000.webp",
+   "textPage": {
+    "file": "news-mirror-text.html",
+    "heading": "A Mirror Coated in Grey",
+    "description": "Curated by Rojin Delfan — Trefpunt, Ghent",
+    "body": "A duo show curated by Rojin Delfan. The following text is about Nozari's own work within the exhibition.\n\nA canvas is not a final destination but a fragile truce — a site where opposing forces like the strict pulse of rhythm and the unstable grit of texture agree to coexist, if only for a second. Through the reuse of masking vinyl carried from one canvas to the next until it can no longer adhere, Nozari deposits the ghosts of previous works into the present: not mere accidents, but the debris of time and the physical accumulation of memory. In the installation, the painting breaks its own skin — the image unfolds across multiple canvases and drifts through the air like a loose constellation of suspended surfaces, transforming the act of painting into an act of architecture.\n\nShown with oil paintings, a mixed-media installation, and silk screen drawings.",
+    "image": "image-tools/news-images/news2.webp",
+    "imageFirst": false
+   }
+  },
+  {
+   "visible": true,
+   "date": "March 25",
+   "year": "2026",
+   "tag": "Writing",
+   "title": "*Different Kinds of Incomplete* — republished in Eurozine",
+   "venue": "Eurozine",
+   "text": "The essay, originally published in rekto:verso, was republished in Eurozine, reaching an expanded European readership across its network of partner journals.",
+   "link": "https://www.eurozine.com/authors/nozari-yasaman/",
+   "linkLabel": "eurozine.com",
+   "image": "",
+   "thumb": "",
+   "textPage": null
+  },
+  {
+   "visible": true,
+   "date": "March",
+   "year": "2026",
+   "tag": "Writing",
+   "title": "*Different Kinds of Incomplete* — published in rekto:verso",
+   "venue": "rekto:verso",
+   "text": "An essay on what it means to live and work within incompleteness — as a condition of making, of displacement, and of how meaning accumulates without ever fully resolving. Published in rekto:verso, the Belgian journal of culture and criticism.",
+   "link": "https://rektoverso.be/lezen/artikels/different-kinds-of-incomplete",
+   "linkLabel": "rektoverso.be",
+   "image": "image-tools/news-images/IMG_20260504_194025_167.jpg",
+   "thumb": "image-tools/news-images/news4-1000.webp",
+   "textPage": null
+  },
+  {
+   "visible": true,
+   "date": "February",
+   "year": "2026",
+   "tag": "Group Exhibition",
+   "title": "*Ik was mis*",
+   "venue": "Second-room Antwerpen × Archipel, Antwerp",
+   "text": "A group exhibition developed in collaboration between Second-room Antwerpen and Archipel.",
+   "link": "",
+   "linkLabel": "",
+   "image": "image-tools/news-images/1.jpg",
+   "thumb": "image-tools/news-images/news5-1000.webp",
+   "textPage": null
+  },
+  {
+   "visible": true,
+   "date": "Nov 19–24",
+   "year": "2025",
+   "tag": "Art Fair",
+   "title": "Abu Dhabi Art 2025 — with Kornfeld Galerie",
+   "venue": "Manarat Al Saadiyat, Abu Dhabi, UAE — Booth E3, Emerge Sector",
+   "text": "Presented alongside Simin Jalilian and Tammam Azzam in the Emerge Sector. The three artists, originally from Tehran and Damascus and now based in Europe, share an engagement with memory, political reality, and the search for new forms of expression across cultures.",
+   "link": "https://kornfeldgalerie.com/art-fairs/6-abu-dhabi-art-2025-abu-dhabi-uae/",
+   "linkLabel": "kornfeldgalerie.com",
+   "image": "image-tools/news-images/IMG_20260504_194025_533.jpg",
+   "thumb": "image-tools/news-images/news6-1000.webp",
+   "textPage": null
+  },
+  {
+   "visible": true,
+   "date": "September 11",
+   "year": "2025",
+   "tag": "Duo Exhibition",
+   "title": "*The Move Between Opacity and Transparency*",
+   "venue": "Curated by Philip Grötzinger — SMAC Berlin",
+   "text": "A duo show with Simin Jalilian, curated by Philip Grötzinger at SMAC Berlin.",
+   "link": "https://smac-berlin.de/",
+   "linkLabel": "smac-berlin.de",
+   "image": "image-tools/news-images/7 (1).webp",
+   "thumb": "image-tools/news-images/news7-1000.webp",
+   "textPage": null
+  },
+  {
+   "visible": true,
+   "date": "Spring",
+   "year": "2025",
+   "tag": "Art Fair",
+   "title": "Art Dubai 2025 — with Dastan Gallery",
+   "venue": "Madinat Jumeirah, Dubai — Booth C-2",
+   "text": "Participated in Art Dubai 2025 through Dastan Gallery, marking the gallery's eleventh year at the fair. The presentation brought together a wide spectrum of works and featured a dynamic, evolving installation across the fair's public days.",
+   "link": "https://dastan.gallery/viewing-room/45/",
+   "linkLabel": "dastan.gallery",
+   "image": "image-tools/news-images/8.jpg",
+   "thumb": "image-tools/news-images/news8-1000.webp",
+   "textPage": null
+  },
+  {
+   "visible": true,
+   "date": "March 1–\nApril 17",
+   "year": "2025",
+   "tag": "Solo Exhibition",
+   "title": "*A Small Ocean Swallowed*",
+   "venue": "68projects, Berlin — with Kornfeld Galerie",
+   "text": "Inspired by Belgium's cultural diversity, Nozari merges her Iranian roots with contemporary European influences to develop an abstract visual language built on a powerful color palette — magenta, orange, vibrant green — and layered surfaces that hold the tension between origin and arrival.",
+   "link": "https://kornfeldgalerie.com/exhibitions/109-yasaman-nozari-a-small-ocean-swallowed/",
+   "linkLabel": "kornfeldgalerie.com",
+   "image": "image-tools/news-images/9 (1).webp",
+   "thumb": "image-tools/news-images/news9-1000.webp",
+   "textPage": null
+  },
+  {
+   "visible": true,
+   "date": "September 12",
+   "year": "2024",
+   "tag": "Solo Exhibition",
+   "title": "*Different Kinds of Incomplete*",
+   "venue": "Ballon Rouge Collective, Brussels",
+   "text": "Nozari's first solo exhibition with Ballon Rouge. In this series, she achieves a collage-like feeling by producing different types of imagery on a single canvas — a chimera of registers and surfaces. At its centre, a recurring cup: a metaphor for painting itself, a space to be filled, a study on light, reflection, and the everyday. A utilitarian object returned to again and again, always with a new texture and perspective, as Nozari mediates between the abstract and the legible.",
+   "link": "https://www.ballonrougecollective.com/yasaman-nozari-2024",
+   "linkLabel": "ballonrougecollective.com",
+   "image": "image-tools/news-images/different.jpg",
+   "thumb": "image-tools/news-images/news10-1000.webp",
+   "textPage": null
+  }
+ ],
+ "about": {
+  "line": "b. 1991, Tehran · Lives and works in Gent, Belgium",
+  "bio": "Yasaman Nozari is a painter and writer based in Gent, Belgium. Her practice moves through layering, masking, and fragmentation, methods shaped by living inside a reality where memory, politics, and daily life are constantly rewritten or hidden. She works in series, reusing materials across canvases so that forms migrate and return altered, and the surface accumulates time rather than resolving into a final image. Central to her process is masking vinyl, reused until it loses adhesion, carrying residue and marks from one painting into the next. Her studio functions as an internal archive, where fragments drawn from news imagery, earlier works, and collage circulate and are continually reactivated.",
+  "image": "image-tools/artist-pics/about.jpg",
+  "description": "Biography, education, exhibitions and writings of the painter Yasaman Nozari.",
+  "sections": [
+   {
+    "title": "Education",
+    "style": "education",
+    "groups": [
+     {
+      "label": "",
+      "entries": [
+       {
+        "year": "",
+        "title": "Advanced Master in Art and Design Research",
+        "detail": "Sint Lucas Antwerpen · 2026–2027"
+       },
+       {
+        "year": "",
+        "title": "Master of Fine Arts",
+        "detail": "KASK & Conservatorium · 2023–2025"
+       },
+       {
+        "year": "",
+        "title": "Bachelor of Fine Arts",
+        "detail": "University of Tehran · 2011–2016"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Group exhibitions",
+    "style": "list",
+    "groups": [
+     {
+      "label": "",
+      "entries": [
+       {
+        "year": "2026",
+        "title": "*A Mirror Coated in Grey*",
+        "detail": "Trefpunt, Gent"
+       },
+       {
+        "year": "2026",
+        "title": "*Ik was mis*",
+        "detail": "The Second Room, Antwerp"
+       },
+       {
+        "year": "2023",
+        "title": "*A Glimpse Inside*",
+        "detail": "Choom Gallery, Sari"
+       },
+       {
+        "year": "2022",
+        "title": "*Lucid Dream*",
+        "detail": "O Gallery, Tehran"
+       },
+       {
+        "year": "2021",
+        "title": "*Joy of Painting*",
+        "detail": "Dastan's Basement, Tehran"
+       },
+       {
+        "year": "2019",
+        "title": "*Episode 4*",
+        "detail": "Mohsen Gallery, Tehran"
+       },
+       {
+        "year": "2018",
+        "title": "*Badha*",
+        "detail": "Delgosha Gallery, Tehran"
+       },
+       {
+        "year": "2018",
+        "title": "*An Instant Mark: On Painting*",
+        "detail": "Knack Gallery, Tehran"
+       },
+       {
+        "year": "2016",
+        "title": "*Greys*",
+        "detail": "Delgosha Gallery, Tehran"
+       },
+       {
+        "year": "2016",
+        "title": "*Running Toward Dreams*",
+        "detail": "Sugar Gallery, Arkansas & Negar Gallery, Tehran"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Art fairs",
+    "style": "list",
+    "groups": [
+     {
+      "label": "",
+      "entries": [
+       {
+        "year": "2025",
+        "title": "Abu Dhabi Art",
+        "detail": "Kornfeld Galerie Berlin"
+       },
+       {
+        "year": "2025",
+        "title": "Art Dubai",
+        "detail": "Dastan Gallery"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Selected writings",
+    "style": "list",
+    "groups": [
+     {
+      "label": "By the artist",
+      "entries": [
+       {
+        "year": "2026",
+        "title": "*Different Kinds of Incomplete: On refusal, erasure and the right to remain unfinished*",
+        "detail": "Eurozine"
+       },
+       {
+        "year": "2026",
+        "title": "*Different Kinds of Incomplete*",
+        "detail": "rekto:verso, Belgium"
+       },
+       {
+        "year": "2025",
+        "title": "*Triptych of Selves: Constellation of Belonging*",
+        "detail": "Master Thesis, KASK"
+       },
+       {
+        "year": "2023",
+        "title": "*Women Who Make Art*",
+        "detail": "Zamineh Magazine"
+       },
+       {
+        "year": "2020",
+        "title": "*Anish Kapoor: Comparative Study*",
+        "detail": "Bachelor's Thesis, University of Tehran"
+       }
+      ]
+     },
+     {
+      "label": "About the artist",
+      "entries": [
+       {
+        "year": "2020",
+        "title": "*Imagination World, Internal Reality and Constructive Landscapes* by Maryam Darvish",
+        "detail": "Honar Online"
+       },
+       {
+        "year": "2020",
+        "title": "*In Motion* by Mohsen Mahmoudi Zadeh",
+        "detail": "Nevesht Art"
+       },
+       {
+        "year": "2017",
+        "title": "*From Painting, to Painting, in Painting* by Farzad Azimbeik",
+        "detail": "Tandis Magazine, issue 363"
+       },
+       {
+        "year": "2017",
+        "title": "*Empty and Intertwined World* by Maryam Roshanfekr",
+        "detail": ""
+       },
+       {
+        "year": "2017",
+        "title": "*The Hum Has Come Out of Society*",
+        "detail": "Honar Online"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
