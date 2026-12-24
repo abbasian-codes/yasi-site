@@ -1,0 +1,190 @@
+/* In-page photo viewer, used with photo-viewer.js */
+
+/* While a photo is open, the page is one screen tall: header, photo, footer. */
+body.photo-viewer-open {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 460px;
+}
+
+.photo-viewer-open .wrapper {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  align-items: stretch;
+}
+
+.photo-viewer-open .wrapper > main {
+  display: flex;
+  flex: 6;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 1.8rem 20px 0;
+}
+
+.photo-viewer-open main > :not(.photo-viewer) {
+  display: none;
+}
+
+.photo-viewer-open .site-footer {
+  margin-top: 0;
+}
+
+.photo-viewer {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 0 64px;
+  color: #111;
+}
+
+.photo-viewer[hidden],
+.photo-viewer [hidden] {
+  display: none;
+}
+
+.photo-viewer-stage {
+  container-type: size;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo-viewer-image {
+  display: block;
+  aspect-ratio: var(--ratio);
+  width: min(100cqw, 100cqh * var(--ratio), var(--max-width));
+  height: auto;
+}
+
+.photo-viewer-error {
+  position: absolute;
+  inset: 50% 24px auto;
+  text-align: center;
+  font-size: 15px;
+}
+
+.photo-viewer-info {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 16px;
+  min-height: 22px;
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.photo-viewer-count {
+  flex: none;
+  font-size: 13px;
+  color: #6f6f6f;
+}
+
+.photo-viewer.is-loading .photo-viewer-count {
+  animation: photo-viewer-pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes photo-viewer-pulse {
+  to {
+    opacity: 0.25;
+  }
+}
+
+.photo-viewer-button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #111;
+  cursor: pointer;
+}
+
+.photo-viewer-button svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+.photo-viewer-button:hover {
+  background: #eee;
+}
+
+.photo-viewer-button:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: -2px;
+}
+
+.photo-viewer-prev,
+.photo-viewer-next {
+  top: calc(50% - 24px);
+}
+
+.photo-viewer-prev {
+  left: 0;
+}
+
+.photo-viewer-next {
+  right: 0;
+}
+
+.photo-viewer-close {
+  top: 0;
+  right: 0;
+}
+
+/* On an upright phone the photo gets the full width and the buttons sit below it. */
+@media (max-width: 768px) and (orientation: portrait) {
+  .photo-viewer-open .wrapper > main {
+    padding: 0;
+    width: 100%;
+  }
+
+  .photo-viewer {
+    padding: 0 0 56px;
+  }
+
+  .photo-viewer-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .photo-viewer-button {
+    top: auto;
+    bottom: 0;
+  }
+
+  .photo-viewer-prev {
+    left: calc(50% - 88px);
+  }
+
+  .photo-viewer-close {
+    right: calc(50% - 24px);
+  }
+
+  .photo-viewer-next {
+    right: calc(50% - 88px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-viewer.is-loading .photo-viewer-count {
+    animation: none;
+  }
+}
